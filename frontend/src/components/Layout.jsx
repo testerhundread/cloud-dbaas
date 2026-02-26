@@ -10,7 +10,8 @@ import {
   UserCircleIcon,
   ArrowRightOnRectangleIcon,
   Bars3Icon,
-  XMarkIcon
+  XMarkIcon,
+  CloudArrowUpIcon
 } from '@heroicons/react/24/outline'
 import { useAuth } from '../contexts/AuthContext'
 import { Link } from 'react-router-dom'
@@ -21,6 +22,7 @@ const navigation = [
   { name: 'Dashboard', href: '/dashboard', icon: HomeIcon },
   { name: 'Databases', href: '/databases', icon: CircleStackIcon },
   { name: 'Projects', href: '/projects', icon: FolderIcon },
+  { name: 'Backups', href: '/backups', icon: CloudArrowUpIcon },
   { name: 'Monitoring', href: '/monitoring', icon: ChartBarIcon },
   { name: 'Performance', href: '/performance', icon: CpuChipIcon },
 ]
